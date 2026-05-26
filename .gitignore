@@ -1,0 +1,44 @@
+# Environment and virtual environments
+.env
+.venv
+venv/
+env/
+
+# Dependencies
+node_modules/
+
+# Build and distribution
+target/
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+
+# Logs and temporary files
+logs/
+tmp/
+temp/
+*.log
+*.tmp
+*.temp
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Project-specific (round metadata - not published)
+score.json
+
+# Data outputs (runtime generated)
+data/output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
